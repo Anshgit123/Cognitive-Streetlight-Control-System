@@ -58,3 +58,6 @@ Notes
 - Default MQTT broker is `broker.hivemq.com`; change broker in code if required.
 - If the camera is not available, supply a video file in `backend/accident_detection` or pass a camera index.
 
+- Thanks for visiting
+
+
